@@ -3,6 +3,34 @@
   "watcherVersion": "0.7.0",
   "scans": [
     {
+      "checkedAt": "2026-12-19T15:04:29.746Z",
+      "durationSeconds": 6,
+      "averageHealth": 87,
+      "counts": {
+        "tracked": 126,
+        "healthy": 65,
+        "possibleUpdates": 0,
+        "metadataChanged": 0,
+        "timedOut": 0,
+        "blocked": 1,
+        "redirected": 1,
+        "notFound": 0,
+        "rateLimited": 57,
+        "serverErrors": 1,
+        "archived": 1,
+        "failed": 0,
+        "needsReview": 3,
+        "highPriority": 1
+      },
+      "changeCounts": {
+        "total": 0,
+        "releases": 0,
+        "statuses": 0,
+        "moved": 0,
+        "newSources": 0
+      }
+    },
+    {
       "checkedAt": "2026-12-18T15:51:40.005Z",
       "durationSeconds": 11,
       "averageHealth": 87,
@@ -642,34 +670,6 @@
         "total": 10,
         "releases": 2,
         "statuses": 8,
-        "moved": 0,
-        "newSources": 0
-      }
-    },
-    {
-      "checkedAt": "2026-11-24T09:28:20.954Z",
-      "durationSeconds": 22,
-      "averageHealth": 85,
-      "counts": {
-        "tracked": 126,
-        "healthy": 65,
-        "possibleUpdates": 4,
-        "metadataChanged": 3,
-        "timedOut": 19,
-        "blocked": 1,
-        "redirected": 1,
-        "notFound": 0,
-        "rateLimited": 31,
-        "serverErrors": 1,
-        "archived": 1,
-        "failed": 0,
-        "needsReview": 18,
-        "highPriority": 5
-      },
-      "changeCounts": {
-        "total": 9,
-        "releases": 2,
-        "statuses": 7,
         "moved": 0,
         "newSources": 0
       }
