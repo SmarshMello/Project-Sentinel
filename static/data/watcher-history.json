@@ -3,6 +3,34 @@
   "watcherVersion": "0.7.0",
   "scans": [
     {
+      "checkedAt": "2026-12-24T16:38:51.852Z",
+      "durationSeconds": 6,
+      "averageHealth": 87,
+      "counts": {
+        "tracked": 126,
+        "healthy": 65,
+        "possibleUpdates": 0,
+        "metadataChanged": 0,
+        "timedOut": 0,
+        "blocked": 1,
+        "redirected": 1,
+        "notFound": 1,
+        "rateLimited": 57,
+        "serverErrors": 0,
+        "archived": 1,
+        "failed": 0,
+        "needsReview": 3,
+        "highPriority": 2
+      },
+      "changeCounts": {
+        "total": 0,
+        "releases": 0,
+        "statuses": 0,
+        "moved": 0,
+        "newSources": 0
+      }
+    },
+    {
       "checkedAt": "2026-12-23T16:45:08.245Z",
       "durationSeconds": 12,
       "averageHealth": 87,
@@ -636,34 +664,6 @@
         "archived": 1,
         "failed": 0,
         "needsReview": 20,
-        "highPriority": 4
-      },
-      "changeCounts": {
-        "total": 16,
-        "releases": 4,
-        "statuses": 11,
-        "moved": 1,
-        "newSources": 0
-      }
-    },
-    {
-      "checkedAt": "2026-11-29T09:27:04.441Z",
-      "durationSeconds": 24,
-      "averageHealth": 86,
-      "counts": {
-        "tracked": 126,
-        "healthy": 65,
-        "possibleUpdates": 3,
-        "metadataChanged": 6,
-        "timedOut": 20,
-        "blocked": 1,
-        "redirected": 1,
-        "notFound": 0,
-        "rateLimited": 28,
-        "serverErrors": 1,
-        "archived": 1,
-        "failed": 0,
-        "needsReview": 17,
         "highPriority": 4
       },
       "changeCounts": {
